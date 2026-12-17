@@ -1,8 +1,8 @@
 # Nimbus AI Studio — Official Canvas MCP Server (OAuth 2.1)
 
-[![Try Free Without Login](https://img.shields.io/badge/Try_Live_Studio-Browse_40%2B_Models_Free-D4AF37?style=for-the-badge)](https://nimbusaigc.com/ai-video-generator?utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=badge_studio)
-[![First-Order Bonus](https://img.shields.io/badge/Pay--As--You--Go-From_%2412_%C2%B7_%2B15%25_1st_Order_Bonus-16A34A?style=for-the-badge)](https://nimbusaigc.com/app/pricing?lang=en&utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=badge_pricing)
-[![MCP OAuth 2.1](https://img.shields.io/badge/MCP-Streamable_HTTP_%2B_OAuth_2.1-0A0A0A?style=for-the-badge)](https://nimbusaigc.com/llm-api-gateway?utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=badge_gateway)
+[![Try Free Without Login](https://img.shields.io/badge/Try_Live_Studio-Browse_40%2B_Models_Free-D4AF37?style=for-the-badge)](https://nimbusaigc.com/seedance-2-5-video-generator?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=badge_seedance)
+[![First-Order Bonus](https://img.shields.io/badge/Pay--As--You--Go-From_%2412_%C2%B7_%2B15%25_1st_Order_Bonus-16A34A?style=for-the-badge)](https://nimbusaigc.com/app/pricing?lang=en&utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=badge_pricing)
+[![MCP OAuth 2.1](https://img.shields.io/badge/MCP-Streamable_HTTP_%2B_OAuth_2.1-0A0A0A?style=for-the-badge)](https://nimbusaigc.com/canvas-mcp-server?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=badge_mcp_server)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](./LICENSE)
 
 > **Pay-as-you-go from $12 · Zero monthly subscriptions · Automatic +15% First-Order Bonus (up to +400 extra credits) · 100% auto-refund on failed renders.**
@@ -13,15 +13,18 @@
 
 | What You Want To Do | Direct Entry (100% English) |
 | :--- | :--- |
-| **Explore Unified LLM + Media API & Canvas MCP Gateway** | **[Open LLM & MCP Gateway →](https://nimbusaigc.com/llm-api-gateway?utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=table_gateway)** |
-| **Watch Seedance 2.5 Demos & 40+ Overseas Video Models** | **[Open AI Video Studio →](https://nimbusaigc.com/ai-video-generator?utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=table_video)** |
-| **Build Multi-Shot AI Short Dramas (Templates & Auto-Split)** | **[Open Comic & Short-Drama Canvas →](https://nimbusaigc.com/ai-comic-drama-workflow?utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=table_drama)** |
-| **Generate 4K Character Anchors & Midjourney 8.2 Quad Grids** | **[Open AI Image Generator →](https://nimbusaigc.com/ai-image-generator?utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=table_image)** |
-| **Compare One-Time Packs ($12 Starter = 598 pts w/ +15% Bonus)** | **[View Live USD Packs & Pricing →](https://nimbusaigc.com/app/pricing?lang=en&utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=table_pricing)** |
-| **Read Full REST API & OAuth 2.1 MCP Docs** | **[Read Public API & MCP Docs →](https://nimbusaigc.com/app/docs?kind=video&lang=en&utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=table_docs)** |
+| **Inspect All 18 Canvas MCP Tools & OAuth 2.1 Guardrails** | **[Open Canvas MCP Server Guide →](https://nimbusaigc.com/canvas-mcp-server?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=table_mcp_server)** |
+| **Direct Seedance 2.5 Multi-Shot Videos (Pay-As-You-Go Comparison)** | **[Open Seedance 2.5 Studio →](https://nimbusaigc.com/seedance-2-5-video-generator?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=table_seedance)** |
+| **Explore Unified LLM + Media API Gateway (OpenAI / Claude / Gemini / Codex)** | **[Open LLM & Media API Gateway →](https://nimbusaigc.com/llm-api-gateway?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=table_gateway)** |
+| **Watch 40+ Overseas AI Video Models (Seedance, Kling, Hailuo, Wan)** | **[Open AI Video Generator →](https://nimbusaigc.com/ai-video-generator?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=table_video)** |
+| **Generate Midjourney 8.2 Quad Grids (73 P-Codes) & 4K Character Anchors** | **[Open AI Image Generator →](https://nimbusaigc.com/ai-image-generator?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=table_image)** |
+| **Build Multi-Shot AI Short Dramas (Templates & Auto-Split)** | **[Open Comic & Short-Drama Canvas →](https://nimbusaigc.com/ai-comic-drama-workflow?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=table_drama)** |
+| **Compare One-Time Packs ($12 Starter = 598 pts w/ +15% Bonus)** | **[View Live USD Packs & Pricing →](https://nimbusaigc.com/app/pricing?lang=en&utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=table_pricing)** |
+| **Read Full REST API & OAuth 2.1 MCP Docs** | **[Read Public API & MCP Docs →](https://nimbusaigc.com/app/docs?kind=video&lang=en&utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=table_docs)** |
 
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://nimbusaigc.com/api/mcp`
 - **OAuth 2.1 Protected Resource Metadata (RFC 9728)**: `https://nimbusaigc.com/.well-known/oauth-protected-resource/api/mcp`
+- **Machine-Readable LLM Docs (`llms.txt`)**: https://nimbusaigc.com/llms.txt (Full reference: https://nimbusaigc.com/llms-full.txt)
 - **Creator Referral Program**: Invite peers via your dashboard `/?ref=` link — friends still get **+15% (up to +400 pts)** on their first pack, and you earn **+10% (up to +300 pts)** auto-credited at T+7 days.
 - **Support**: support@nimbusaigc.com
 
@@ -53,7 +56,7 @@ Autonomous AI agents should never trigger unbounded paid video renders inside a 
 
 Nimbus Canvas MCP uses **OAuth 2.1 Authorization Code + PKCE (`S256`)** with workspace-scoped public client IDs created inside your Nimbus account (no plaintext API keys or client secrets are stored in your local IDE config):
 
-1. Open **[Nimbus AI Studio](https://nimbusaigc.com/llm-api-gateway?utm_source=github_mcp&utm_medium=readme&utm_campaign=wave2_mcp&utm_content=setup_link)**, sign in, and go to **Canvas → AI Access**.
+1. Open **[Nimbus Canvas MCP Server](https://nimbusaigc.com/canvas-mcp-server?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=setup_link)**, sign in, and go to **Canvas → AI Access**.
 2. Click **New Connection**, choose the specific canvas(es) you want to grant access to, and keep generation read/draft-only or set a 24-hour credit cap.
 3. Select your MCP client preset (**Claude Desktop / Claude Code**, **Cursor**, **Codex**, **VS Code**, or **Generic stdio via `npx -y mcp-remote@0.14.3`**) and paste the generated configuration snippet.
 4. Complete the one-time browser OAuth 2.1 approval screen when your agent first connects.
