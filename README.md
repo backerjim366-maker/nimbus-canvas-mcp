@@ -1,5 +1,7 @@
 # Nimbus AI Studio — Official Canvas MCP Server (OAuth 2.1)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-backerjim366-maker-nimbus-canvas-mcp-0358b358/badge.svg)](https://www.tensorblock.co/mcp/servers/github-backerjim366-maker-nimbus-canvas-mcp-0358b358)
+
 [![Try Free Without Login](https://img.shields.io/badge/Try_Live_Studio-Browse_40%2B_Models_Free-D4AF37?style=for-the-badge)](https://nimbusaigc.com/seedance-2-5-video-generator?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=badge_seedance)
 [![First-Order Bonus](https://img.shields.io/badge/Pay--As--You--Go-From_%2412_%C2%B7_%2B15%25_1st_Order_Bonus-16A34A?style=for-the-badge)](https://nimbusaigc.com/app/pricing?lang=en&utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=badge_pricing)
 [![MCP OAuth 2.1](https://img.shields.io/badge/MCP-Streamable_HTTP_%2B_OAuth_2.1-0A0A0A?style=for-the-badge)](https://nimbusaigc.com/canvas-mcp-server?utm_source=github_mcp&utm_medium=readme&utm_campaign=geo_launch&utm_content=badge_mcp_server)
